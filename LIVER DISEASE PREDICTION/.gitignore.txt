@@ -1,0 +1,13 @@
+# Ignore dataset files
+*.csv
+*.xlsx
+*.xls
+
+# Ignore environment or cache files
+__pycache__/
+*.pyc
+.env
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
